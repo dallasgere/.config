@@ -15,7 +15,7 @@ return {
             enabled = true,
             -- Layout presets — uncomment one at a time to try:
             layout = {
-                preset = "ivy", -- bottom bar, results + preview side by side
+                preset = "telescope", -- bottom bar, results + preview side by side
                 auto_hide = { "input" }
             },
             -- layout = { preset = "ivy_split" }, -- like ivy but preview opens in main window
@@ -31,6 +31,12 @@ return {
                 grep = {
                     -- treat input as literal text so special chars like ( ) [ don't break search
                     args = { "--fixed-strings" },
+                },
+                lines = {
+                    layout = {
+                        preset = "telescope",
+                        preview = true, -- use the picker's own preview pane instead of the main window
+                    },
                 },
             },
             win = {
@@ -69,6 +75,9 @@ return {
         vim.keymap.set('n', '<leader>fk', function() Snacks.picker.keymaps() end, { desc = "Keymaps" })
         vim.keymap.set('n', '<leader>gs', function() Snacks.picker.git_status() end, { desc = "Git status" })
         vim.keymap.set('n', '<leader>gl', function() Snacks.picker.git_log() end, { desc = "Git log" })
+        vim.keymap.set("n", "<leader>r", function()
+            Snacks.picker.lsp_references()
+        end, { noremap = true, silent = true, desc = "LSP References" })
 
         -- lazygit
         vim.keymap.set('n', '<leader>lg', function()

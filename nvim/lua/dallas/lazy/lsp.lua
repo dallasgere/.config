@@ -36,7 +36,7 @@ return {
             },
         })
 
-        vim.lsp.enable({ "vtsls", "html", "cssls", "biome", "pyrefly", "lua_ls", "clangd" })
+        vim.lsp.enable({ "vtsls", "html", "cssls", "biome", "pyrefly", "lua_ls", "clangd", "gopls", "rust_analyzer" })
 
         vim.keymap.set("n", "K", function()
             vim.lsp.buf.hover({
