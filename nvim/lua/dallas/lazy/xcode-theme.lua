@@ -7,8 +7,8 @@ return {
         -- bold_keywords = true,
         -- italic_comments = false,
     },
-    -- config = function(_, opts)
-    --     require("xcode").setup(opts)
-    --     vim.cmd.colorscheme("xcode")
-    -- end,
+    config = function(_, opts)
+        -- require("xcode").setup(opts)
+        -- vim.cmd.colorscheme("xcode")
+    end,
 }
