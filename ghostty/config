@@ -11,9 +11,9 @@ font-style = bold
 font-size = 13
 font-family = "Jetbrains Mono NL"
 
-# background-opacity = 0.95
-# background-blur = macos-glass-regular
+background-opacity = 0.95
+background-blur = macos-glass-regular
 
-# theme = "TokyoNight"
-theme = "Xcode Dark"
+theme = "TokyoNight"
+# theme = "Xcode Dark"
 
